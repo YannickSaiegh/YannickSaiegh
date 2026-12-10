@@ -21,7 +21,7 @@ Developer focused on **defensive cybersecurity tooling**, **OSINT reconnaissance
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **Vyrexis** | Python Flask JS SQLite WAL Stripe | Unified SOC & forensics workbench: client-side binary/EXIF sandbox, VirusTotal v3 & MalwareBazaar threat intel, **5,025-site Sherlock OSINT** engine with canary verification, DoH/CT auditing, and Curve25519 WireGuard provisioning. |
-| [**BasicDOS**](https://github.com/YannickSaiegh/BasicDOS) | Python Pytest GitHub Actions | Educational HTTP load-testing and server resilience benchmarking CLI tool with automated CI test suite. |
+| [**BasicDOS**](https://github.com/YannickSaiegh/BasicDOS) | Python Pytest GitHub Actions | Educational HTTP load-testing and server resilience benchmarking CLI tool with automated CI test suite. (One of my first projects) |
 | [**ScraperWEB**](https://github.com/YannickSaiegh/ScraperWEB) | Python | Automated web data extraction and structured scraping toolkit. |
 
 ---
